@@ -1,0 +1,29 @@
+[
+  {
+    "domain": ".x.com",
+    "name": "auth_token",
+    "value": "YOUR-AUTH-TOKEN",
+    "path": "/",
+    "secure": true,
+    "httpOnly": true,
+    "sameSite": "None"
+  },
+  {
+    "domain": ".x.com",
+    "name": "ct0",
+    "value": "YOUR-CT0-VALUE",
+    "path": "/",
+    "secure": true,
+    "httpOnly": false,
+    "sameSite": "Lax"
+  },
+  {
+    "domain": ".x.com",
+    "name": "kdt",
+    "value": "YOUR-KDT-VALUE",
+    "path": "/",
+    "secure": true,
+    "httpOnly": true,
+    "sameSite": "Lax"
+  }
+]
